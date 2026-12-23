@@ -44,8 +44,6 @@ The commands below were detected from the files of the repository. They were not
 | Purpose | Command | Detected from |
 | --- | --- | --- |
 | Test | `python -m pytest scripts` | Python test files under `scripts` |
-| Pipeline step | `uv sync --locked --group docs` | `.github/workflows/docs.yml` |
-| Pipeline step | `bun scripts/docs-rewrite-links.ts` | `.github/workflows/docs.yml` |
 | Pipeline step | `uv run zensical build --strict` | `.github/workflows/docs.yml` |
 
 ## Actions that cannot be undone
