@@ -1,0 +1,27 @@
+{
+  "protocol": "model-evaluation",
+  "protocol_version": "1.0.0",
+  "hash": "SHA-256 of each file after its line endings are normalised to a line feed",
+  "files": {
+    "Intent.md": "f841cc6b467b54e46a11a0e2d18f1079c02105cdcc09a93fc3bc3c8f012d155a",
+    "README.md": "1e4da2d55fbe9606da63fbd71bdabfae583eaea6bc7ebce4bb4eb4970afa88a2",
+    "Sources.md": "74d43b71eb71e9647635ce0078c1cb0999962dbd7d1a1ea5b42f59ab0a946b99",
+    "adr/0001-keep-the-protocol-free-of-model-names.md": "c9dd470f844f801c8260d827dba6d0afc6cfa1383bde13ddbc18cafb5b59cf20",
+    "adr/0002-prove-work-with-evidence-from-the-real-thing.md": "3a53bbf030b93449992946d4fea0d55dc860747db399299703848c30ea9085f5",
+    "adr/0003-turn-repeated-corrections-into-checks.md": "93729d28359a900cf6d67714965e8c3e958f791660ef3d99bc03e5ff6da34265",
+    "adr/0004-evaluate-a-new-model-on-real-work.md": "4d000beed1f0282ef16a582d2957843d38e735295851e7a21e64b3a976a15a22",
+    "adr/0005-delete-before-adding-when-the-model-changes.md": "910d5275444460c3111e0c8ba7c0ad7e56b28a449e161a4f8513cb4697aa1c99",
+    "adr/0006-let-verification-earn-autonomy.md": "07accd1aa3ca1ffb1f093c8cf375327b36a11489e63e14045a02feae8516dd00",
+    "adr/0007-record-every-evaluation-and-keep-a-way-back.md": "17a1cb6002ec065bc45c444513422f8cfd884bb1b4ad81ed767bc9e9961a8092",
+    "adr/0008-vendor-the-protocol-and-check-it-by-script.md": "8ebfe7665c1d937d67b531274c3867691b603096f6ad8c3b59a238ec901d1934",
+    "evaluations/README.md": "9b49a59efd24f095930f21e814f1704f106b27e9e2744d92dd8c449b825d2fe5",
+    "evaluations/_template.md": "2a03d63a9036cbcc24b327bed0a65c9c059fc61fbbd2676e7585c28e46a908c6",
+    "model-profiles/README.md": "eb1f7dff461e1c35dc3789060dbc618ca0f6062b10b69a5c8826c36608b0f354",
+    "model-profiles/_template.md": "5757f8151f1f057c4a988ce6207a897e6d8dd4562586aff201bf0a76cbe2341a",
+    "model-profiles/claude-opus-5-6.md": "e864413b2477d18346c7f19be216e770cbe2782152542f31cd31ce107db27640",
+    "model-profiles/gemini-4-carbon.md": "e40d2b150148eb46b8815f43d70179129f0f2a51a826424fd8ad7eb40786c14f",
+    "model-profiles/gpt-6-3-astra.md": "920f39aa82c08ba78c6d4883a882ab316af84e6e7c538371053c4fc2388dffa5",
+    "prd/Model-evaluation.md": "73f722f89d1c67aea6f3218fadef1bf9399d525965c7d8da7d68dac894714587",
+    "verify.py": "747e67a8998bf6b33f428c4dbf8707ea828043efe9315d847ddfbf116f36089b"
+  }
+}
